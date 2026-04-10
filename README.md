@@ -1,1 +1,2 @@
-# Train_Consist_app
+public class TrainConsistManagementApp {
+}
